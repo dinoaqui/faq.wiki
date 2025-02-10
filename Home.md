@@ -1,5 +1,9 @@
 Welcome to the faq wiki!
 
-Problema 1: quero resposta 1
+Aqui você encontra as respostas das perguntas.
 
-Resposta 1: https://github.com/dinoaqui/faq/issues/1
+1
+
+2
+
+3
