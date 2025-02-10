@@ -1,1 +1,0 @@
-Resposta 1: https://github.com/dinoaqui/faq/issues/1
